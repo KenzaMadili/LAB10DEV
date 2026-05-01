@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <style name="Theme.NavigationDrawerDemo" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryContainer">#283593</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#26C6DA</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:colorBackground">#F6F8FC</item>
+        <item name="android:statusBarColor">#1A237E</item>
+        <item name="android:navigationBarColor">#F6F8FC</item>
+    </style>
+</resources>
